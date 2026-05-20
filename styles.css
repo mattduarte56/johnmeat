@@ -528,6 +528,9 @@ ul   { list-style: none; }
   display: flex; align-items: center; justify-content: space-between;
   font-size: 0.82rem;
 }
+.footer-bottom-right { display: flex; align-items: center; gap: 24px; }
+.made-by { color: rgba(255,255,255,0.4); font-size: 0.78rem; transition: color var(--ease); }
+.made-by:hover { color: var(--white); }
 .back-to-top { color: var(--blue-300); transition: color var(--ease); }
 .back-to-top:hover { color: var(--white); }
 
