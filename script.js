@@ -4,9 +4,9 @@
 
 // Gallery images — filenames inside the images/ folder
 const galleryImages = [
-  "gallery-1.jpg",
-  "gallery-2.jpg",
-  "gallery-3.jpg",
+  "shop-meat-cuts.jpg",
+  "istockphoto-1315903639-612x612.jpg",
+  "deli meats.jpg",
 ];
 
 // --- Gallery ---
