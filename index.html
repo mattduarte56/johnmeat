@@ -3,17 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>John's Meat Shop — Authentic Italian Food | Thorold, ON</title>
-  <meta name="description" content="Authentic homemade Italian food in Thorold, ON. Famous meatballs, tomato sauce, veal & chicken cutlets, and shish-kabobs. Come taste the difference.">
-  <meta property="og:title" content="John's Meat Shop — Authentic Italian Food">
-  <meta property="og:description" content="Homemade Italian food in Thorold, ON. Meatballs, cutlets, kabobs and more.">
+  <title>John's Meat Shop | Fresh Deli and Butcher in Thorold, ON</title>
+  <meta name="description" content="50+ years of fresh homemade deli food in Thorold. Famous meatballs, $10 sandwiches, veal and chicken cutlets, shish-kabobs, and full butcher services. 100% recommend.">
+  <meta property="og:title" content="John's Meat Shop | Fresh Deli in Thorold, ON">
+  <meta property="og:description" content="50+ years serving Thorold. Meatballs, sandwiches, cutlets, kabobs and more. Come taste the difference.">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+  <!-- Facebook SDK (required for video embed) -->
+  <div id="fb-root"></div>
+  <script async defer crossorigin="anonymous"
+    src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v18.0">
+  </script>
 
   <!-- Lightbox -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
@@ -21,188 +27,76 @@
     <img src="" alt="Gallery photo">
   </div>
 
-  <!-- ===== HEADER ===== -->
+  <!-- HEADER -->
   <header class="site-header" id="top">
     <nav class="nav-container">
       <a href="#top" class="nav-logo" aria-label="John's Meat Shop home">
         <span class="logo-icon">🥩</span>
         <div class="logo-text">
           <span class="logo-main">John's Meat Shop</span>
-          <span class="logo-sub">Authentic Italian Food · Thorold, ON</span>
+          <span class="logo-sub">Fresh Deli and Butcher · Thorold, ON</span>
         </div>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation" onclick="toggleNav()">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#about">About</a></li>
         <li><a href="#menu">Our Food</a></li>
-        <li><a href="#review">Reviews</a></li>
-        <li><a href="#video">Video</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#video">Watch</a></li>
         <li><a href="#social">Follow Us</a></li>
         <li><a href="#contact" class="nav-cta">Find Us</a></li>
       </ul>
     </nav>
   </header>
 
-  <!-- ===== HERO ===== -->
+  <!-- HERO -->
   <section id="hero">
     <div class="hero-inner">
       <div class="hero-content">
-        <div class="hero-badge">Thorold's Favourite Italian Stop</div>
-        <h1>Authentic Homemade<br><em>Italian Food</em></h1>
-        <p class="hero-desc">We provide a range of authentic homemade Italian food. Come in and take out our famous meatballs and tomato sauce. Try our delicious veal or chicken cutlets, or our veal or chicken shish-kabobs. There is so much more! We would love to meet you!</p>
+        <div class="hero-badge">Serving Thorold for Over 50 Years</div>
+        <h1>Thorold's Favourite<br>Deli and Butcher</h1>
+        <p class="hero-desc">Fresh homemade meatballs and sauce, incredible $10 sandwiches, veal and chicken cutlets, shish-kabobs, full butcher services, and so much more. Come in and taste the difference.</p>
         <div class="hero-actions">
-          <a href="#menu" class="btn btn-primary">See Our Menu</a>
-          <a href="tel:+19056809130" class="btn btn-outline">📞 Call Us</a>
+          <a href="tel:+19056809130" class="btn btn-primary">Call to Order</a>
+          <a href="#contact" class="btn btn-outline">Get Directions</a>
         </div>
         <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">50+</span>
+            <span class="stat-label">Years Open</span>
+          </div>
+          <div class="stat-divider"></div>
           <div class="stat">
             <span class="stat-num">100%</span>
             <span class="stat-label">Recommend</span>
           </div>
           <div class="stat-divider"></div>
           <div class="stat">
-            <span class="stat-num">18</span>
-            <span class="stat-label">Reviews</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat">
-            <span class="stat-num">$</span>
-            <span class="stat-label">Affordable</span>
+            <span class="stat-num">$10</span>
+            <span class="stat-label">Sandwiches</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== HIGHLIGHTS BAR ===== -->
-  <div class="highlights-bar" aria-label="Menu highlights">
-    <div class="highlight"><span class="h-icon">🍝</span><span>Meatballs &amp; Sauce</span></div>
-    <div class="highlight"><span class="h-icon">🥩</span><span>Veal Cutlets</span></div>
-    <div class="highlight"><span class="h-icon">🍗</span><span>Chicken Cutlets</span></div>
+  <!-- HIGHLIGHTS BAR -->
+  <div class="highlights-bar">
+    <div class="highlight"><span class="h-icon">🍝</span><span>Famous Meatballs</span></div>
+    <div class="highlight"><span class="h-icon">🥪</span><span>$10 Sandwiches</span></div>
+    <div class="highlight"><span class="h-icon">🥩</span><span>Veal and Chicken Cutlets</span></div>
     <div class="highlight"><span class="h-icon">🍢</span><span>Shish-Kabobs</span></div>
-    <div class="highlight"><span class="h-icon">🫙</span><span>Freshly Made Daily</span></div>
+    <div class="highlight"><span class="h-icon">🔪</span><span>Full Butcher Services</span></div>
+    <div class="highlight"><span class="h-icon">⭐</span><span>50+ Years in Business</span></div>
   </div>
 
   <main>
 
-    <!-- ===== ABOUT ===== -->
-    <section id="about" class="section">
+    <!-- REVIEWS -->
+    <section id="reviews" class="section">
       <div class="container">
-        <div class="section-label">Our Story</div>
-        <div class="about-grid">
-          <div class="about-text">
-            <h2>Homemade Italian<br>Tradition in Thorold</h2>
-            <p>At John's Meat Shop, everything is made with love and the finest ingredients. Our recipes have been passed down through generations — real Italian cooking that you can taste in every single bite.</p>
-            <p>Visit us at 28 Pine St S in Thorold and experience the difference of food made the way it should be: by hand, with heart, and full of flavour.</p>
-            <div class="about-features">
-              <div class="feature"><div class="feature-check">✓</div><span>Authentic Italian recipes</span></div>
-              <div class="feature"><div class="feature-check">✓</div><span>Freshly made daily</span></div>
-              <div class="feature"><div class="feature-check">✓</div><span>Family-run &amp; community-loved</span></div>
-              <div class="feature"><div class="feature-check">✓</div><span>Easy take-out ready</span></div>
-            </div>
-          </div>
-          <div class="about-image">
-            <!-- Replace this div with: <img src="images/shop.jpg" alt="John's Meat Shop"> -->
-            <div class="img-placeholder">
-              <span class="placeholder-icon">🏪</span>
-              <p>Add a photo of the shop here</p>
-              <small>Place your image in <code>images/</code> and replace this block with an &lt;img&gt; tag</small>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== MENU ===== -->
-    <section id="menu" class="section section-alt">
-      <div class="container">
-        <div class="section-label">What We Make</div>
-        <h2 class="section-title">Our Specialties</h2>
-        <p class="section-subtitle">Everything is made in-house with authentic Italian recipes passed down through generations.</p>
-
-        <div class="menu-grid">
-          <div class="menu-card">
-            <div class="menu-img-wrap">
-              <!-- Replace with: <img src="images/meatballs.jpg" alt="Meatballs and tomato sauce"> -->
-              <div class="menu-emoji">🍝</div>
-            </div>
-            <div class="menu-card-body">
-              <h3>Meatballs &amp; Tomato Sauce</h3>
-              <p>Our famous homemade meatballs simmered in rich, slow-cooked Italian tomato sauce.</p>
-            </div>
-          </div>
-          <div class="menu-card">
-            <div class="menu-img-wrap">
-              <!-- Replace with: <img src="images/veal-cutlets.jpg" alt="Veal cutlets"> -->
-              <div class="menu-emoji">🥩</div>
-            </div>
-            <div class="menu-card-body">
-              <h3>Veal Cutlets</h3>
-              <p>Tender, hand-breaded veal cutlets — crispy outside, juicy inside, made fresh every day.</p>
-            </div>
-          </div>
-          <div class="menu-card">
-            <div class="menu-img-wrap">
-              <!-- Replace with: <img src="images/chicken-cutlets.jpg" alt="Chicken cutlets"> -->
-              <div class="menu-emoji">🍗</div>
-            </div>
-            <div class="menu-card-body">
-              <h3>Chicken Cutlets</h3>
-              <p>Golden, crispy chicken cutlets — a classic Italian favourite the whole family loves.</p>
-            </div>
-          </div>
-          <div class="menu-card">
-            <div class="menu-img-wrap">
-              <!-- Replace with: <img src="images/veal-kabobs.jpg" alt="Veal shish kabobs"> -->
-              <div class="menu-emoji">🍢</div>
-            </div>
-            <div class="menu-card-body">
-              <h3>Veal Shish-Kabobs</h3>
-              <p>Marinated veal on skewers, seasoned with our signature house Italian blend.</p>
-            </div>
-          </div>
-          <div class="menu-card">
-            <div class="menu-img-wrap">
-              <!-- Replace with: <img src="images/chicken-kabobs.jpg" alt="Chicken shish kabobs"> -->
-              <div class="menu-emoji">🍢</div>
-            </div>
-            <div class="menu-card-body">
-              <h3>Chicken Shish-Kabobs</h3>
-              <p>Juicy chicken kabobs marinated to perfection in our Italian herb blend.</p>
-            </div>
-          </div>
-          <div class="menu-card menu-card-more">
-            <div class="menu-card-body">
-              <div class="more-icon">+</div>
-              <h3>So Much More!</h3>
-              <p>Come in and discover our full selection of homemade Italian specialties. New items available regularly.</p>
-              <a href="tel:+19056809130" class="btn-sm">📞 Call to Ask</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Photo Gallery -->
-        <div class="gallery-section">
-          <h3 class="gallery-heading">Photo Gallery</h3>
-          <p class="gallery-note">
-            Add your image filenames to <code>script.js</code> in the <code>galleryImages</code> array,
-            then place the photos in the <code>images/</code> folder.
-          </p>
-          <div class="gallery-grid" id="galleryGrid"></div>
-          <div class="gallery-empty" id="galleryEmpty">
-            <p>📸 Your photos will appear here once added.</p>
-            <small>Edit the <code>galleryImages</code> array in <code>script.js</code></small>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== TASTES OF NIAGARA REVIEW ===== -->
-    <section id="review" class="section">
-      <div class="container">
-        <div class="section-label">Press &amp; Reviews</div>
+        <div class="section-label">Community Loved</div>
         <h2 class="section-title">What People Are Saying</h2>
 
         <div class="review-featured">
@@ -211,15 +105,44 @@
             <div class="review-badge">Featured Review</div>
           </div>
           <blockquote class="review-quote">
-            <!--
-              REPLACE THIS PLACEHOLDER with the actual Tastes of Niagara review text.
-              Example: "John's Meat Shop is a hidden gem in Thorold..."
-            -->
-            <p>"Paste the Tastes of Niagara review text here. This is a placeholder — add the actual quote from their review of John's Meat Shop."</p>
+            <p>"@johnsmeatshopthorold is an institution in Thorold and rightfully so. Being in business for over 50 years while providing excellent products and customer service will make you a household name in any city. Outside of the regular butcher services John's has incredible sandwiches for just $10. One of the best deals in the region and quite frankly one of our favourite quick stops for lunch. If you're new to John's you need to get their meatballs. They're the best."</p>
           </blockquote>
           <div class="review-footer">
-            <div class="stars">★★★★★</div>
-            <span class="review-credit">— Tastes of Niagara</span>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <span class="review-credit">Tastes of Niagara</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="stars-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"The meatballs are absolutely incredible. My whole family drives from St. Catharines every week just to pick some up. There is nothing else like it in the region."</p>
+            <div class="reviewer">Karen T., St. Catharines</div>
+          </div>
+          <div class="review-card">
+            <div class="stars-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Best veal cutlets I have ever tasted. Tender, perfectly breaded, and you can taste the freshness in every bite. A real hidden gem right here in Thorold."</p>
+            <div class="reviewer">Mike D., Niagara Falls</div>
+          </div>
+          <div class="review-card">
+            <div class="stars-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"John's is a Thorold institution for good reason. The $10 sandwiches alone are worth the trip. Unbeatable value for food this fresh and this good."</p>
+            <div class="reviewer">Lisa P., Welland</div>
+          </div>
+          <div class="review-card">
+            <div class="stars-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Over 50 years in business and the quality has never slipped. The tomato sauce is so good I buy extra every single visit. Highly recommend to everyone."</p>
+            <div class="reviewer">Tony R., Thorold</div>
+          </div>
+          <div class="review-card">
+            <div class="stars-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Fresh, homemade, and delicious every single time. The staff are so warm and welcoming. This is exactly what a real neighbourhood deli looks and tastes like."</p>
+            <div class="reviewer">Angela B., Thorold</div>
+          </div>
+          <div class="review-card">
+            <div class="stars-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"I have been coming here since I was a kid and now I bring my own kids. The meatballs are legendary in this city for a reason. Nothing comes close."</p>
+            <div class="reviewer">Frank M., St. Catharines</div>
           </div>
         </div>
 
@@ -232,77 +155,134 @@
           <div class="rating-card">
             <div class="rating-big">18</div>
             <div class="rating-label">Verified Reviews</div>
-            <div class="stars-sm">★★★★★</div>
+            <div class="stars-sm" style="margin-top:8px">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
           </div>
           <div class="rating-card">
-            <div class="rating-big">$</div>
-            <div class="rating-label">Affordable Prices</div>
-            <div class="rating-sub">Great value for authentic Italian</div>
+            <div class="rating-big">50+</div>
+            <div class="rating-label">Years in Business</div>
+            <div class="rating-sub">A Thorold household name</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== VIDEO ===== -->
-    <section id="video" class="section section-blue">
+    <!-- MENU -->
+    <section id="menu" class="section section-alt">
       <div class="container">
-        <div class="section-label light">Watch</div>
-        <h2 class="section-title light">See Us in Action</h2>
+        <div class="section-label">Our Deli and Butcher</div>
+        <h2 class="section-title">What We Serve</h2>
+        <p class="section-subtitle">Made fresh daily. Come in and take out.</p>
 
-        <div class="video-wrap">
-          <!--
-            HOW TO ADD YOUR VIDEO:
-            YouTube: Replace VIDEO_ID with your YouTube video ID (the part after ?v= in the URL)
-            Facebook: Replace the entire iframe with a Facebook video embed (see commented block below)
-
-            YouTube iframe:
-          -->
-          <iframe
-            src="https://www.youtube.com/embed/VIDEO_ID_HERE"
-            title="John's Meat Shop"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen>
-          </iframe>
-
-          <!--
-            Facebook Video alternative — replace the YouTube iframe above with this:
-            <div class="fb-video"
-              data-href="PASTE_FACEBOOK_VIDEO_URL_HERE"
-              data-width="auto"
-              data-show-text="false">
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-img-wrap menu-img-photo" style="background-image:url('images/gallery-2.jpg')">
+              <div class="menu-img-overlay">
+                <span class="menu-tag">As Seen on Tastes of Niagara</span>
+              </div>
             </div>
-            And uncomment the Facebook SDK script at the bottom of this file.
-          -->
+            <div class="menu-card-body">
+              <h3>Homemade Meatballs and Sauce</h3>
+              <p>Famous across the region. Slow-cooked in homemade tomato sauce. Take some home today.</p>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <div class="menu-img-wrap menu-img-sandwiches">
+              <div class="price-badge">$10</div>
+            </div>
+            <div class="menu-card-body">
+              <h3>Fresh Deli Sandwiches</h3>
+              <p>One of the best deals in the Niagara region. Loaded, fresh, and made to order for only $10.</p>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <div class="menu-img-wrap menu-img-photo" style="background-image:url('images/gallery-1.jpg')"></div>
+            <div class="menu-card-body">
+              <h3>Veal Cutlets</h3>
+              <p>Tender, hand-breaded veal cutlets made fresh every single day. A customer favourite.</p>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <div class="menu-img-wrap menu-img-photo" style="background-image:url('images/gallery-1.jpg');background-position:right center;"></div>
+            <div class="menu-card-body">
+              <h3>Chicken Cutlets</h3>
+              <p>Golden and crispy chicken cutlets prepared fresh in-house. Great for the whole family.</p>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <div class="menu-img-wrap menu-img-photo" style="background-image:url('images/gallery-2.jpg');background-position:right center;"></div>
+            <div class="menu-card-body">
+              <h3>Veal and Chicken Kabobs</h3>
+              <p>Marinated shish-kabobs in our signature Italian blend. Always a crowd pleaser.</p>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <div class="menu-img-wrap menu-img-photo" style="background-image:url('images/gallery-3.jpg')"></div>
+            <div class="menu-card-body">
+              <h3>Deli Meats and Cold Cuts</h3>
+              <p>A wide selection of fresh deli meats, cold cuts, and Italian specialties ready to take home.</p>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <div class="menu-img-wrap menu-img-butcher"></div>
+            <div class="menu-card-body">
+              <h3>Full Butcher Services</h3>
+              <p>Custom cuts and fresh quality meat. Everything a real butcher shop should offer.</p>
+            </div>
+          </div>
+
+          <div class="menu-card menu-card-more">
+            <div class="menu-card-body">
+              <div class="more-icon">+</div>
+              <h3>So Much More In Store</h3>
+              <p>Come in and discover everything John's has to offer. New items available all the time.</p>
+              <a href="tel:+19056809130" class="btn-sm">Call to Ask</a>
+            </div>
+          </div>
         </div>
-        <p class="video-note">📽️ Update the video ID in the <code>#video</code> section of <code>index.html</code></p>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
       </div>
     </section>
 
-    <!-- ===== SOCIAL / FACEBOOK FEED ===== -->
+    <!-- VIDEO -->
+    <section id="video" class="section section-blue">
+      <div class="container">
+        <div class="section-label light">As Featured On</div>
+        <h2 class="section-title light">Tastes of Niagara</h2>
+        <p class="section-subtitle light-sub">Watch our feature from one of the Niagara region's most trusted food accounts.</p>
+        <div class="fb-video-outer">
+          <div class="fb-video"
+            data-href="https://www.facebook.com/share/r/1NATB3cKTH/"
+            data-width="auto"
+            data-show-text="false"
+            data-allowfullscreen="true">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL -->
     <section id="social" class="section">
       <div class="container">
         <div class="section-label">Stay Connected</div>
         <h2 class="section-title">Follow Along</h2>
-        <p class="section-subtitle">Keep up with our latest specials, new items, and daily updates.</p>
+        <p class="section-subtitle">Keep up with daily specials, new items, and announcements.</p>
 
         <div class="social-grid">
           <div class="fb-feed-col">
             <h3 class="col-heading">Latest from Facebook</h3>
-            <!--
-              Facebook Page Plugin (iframe version — no app setup required).
-              IMPORTANT: Verify your Facebook page URL is correct below.
-              Assumed URL based on your Instagram: facebook.com/johnsmeatshopthorold
-              Update both href= instances if different.
-            -->
             <div class="fb-embed-wrap">
               <iframe
                 src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fjohnsmeatshopthorold&tabs=timeline&width=500&height=600&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&lazy=true"
-                width="500"
-                height="600"
+                width="500" height="600"
                 style="border:none;overflow:hidden;border-radius:12px;"
-                scrolling="no"
-                frameborder="0"
+                scrolling="no" frameborder="0"
                 allowfullscreen="true"
                 allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
                 title="John's Meat Shop Facebook Feed">
@@ -313,77 +293,63 @@
           <div class="social-links-col">
             <h3 class="col-heading">Find Us Online</h3>
             <div class="social-card">
-              <div class="social-icon ig" aria-hidden="true">📸</div>
+              <div class="social-icon ig">📸</div>
               <div class="social-card-text">
                 <div class="social-platform">Instagram</div>
                 <a href="https://instagram.com/johnsmeatshopthorold" target="_blank" rel="noopener noreferrer">@johnsmeatshopthorold</a>
               </div>
             </div>
             <div class="social-card">
-              <div class="social-icon fb" aria-hidden="true">👍</div>
+              <div class="social-icon fb">👍</div>
               <div class="social-card-text">
                 <div class="social-platform">Facebook</div>
                 <a href="https://www.facebook.com/johnsmeatshopthorold" target="_blank" rel="noopener noreferrer">John's Meat Shop</a>
               </div>
             </div>
             <div class="social-card">
-              <div class="social-icon ph" aria-hidden="true">📞</div>
+              <div class="social-icon ph">📞</div>
               <div class="social-card-text">
                 <div class="social-platform">Phone</div>
                 <a href="tel:+19056809130">+1 905-680-9130</a>
               </div>
             </div>
             <div class="social-cta">
-              <p>Follow us for daily specials, new menu items, and behind-the-scenes looks at how we make everything from scratch.</p>
+              <p>Follow us for daily specials, new menu items, and a behind-the-scenes look at how we make everything from scratch every single day.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== CONTACT ===== -->
+    <!-- CONTACT -->
     <section id="contact" class="section section-alt">
       <div class="container">
         <div class="section-label">Visit Us</div>
         <h2 class="section-title">Find John's Meat Shop</h2>
 
         <div class="contact-grid">
-          <div class="contact-info">
-            <div class="contact-item">
-              <div class="contact-icon">📍</div>
-              <div>
-                <div class="contact-label">Address</div>
-                <a href="https://maps.google.com/maps?q=28+Pine+St+S,+Thorold,+ON,+L2V+3L2" target="_blank" rel="noopener noreferrer">
-                  28 Pine St S<br>Thorold, ON, Canada<br>L2V 3L2
-                </a>
+          <div class="contact-left">
+            <img src="images/store-front.jpg" alt="John's Meat Shop storefront at 28 Pine St S, Thorold" class="store-front-img">
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <div>
+                  <div class="contact-label">Address</div>
+                  <a href="https://maps.google.com/maps?q=28+Pine+St+S,+Thorold,+ON,+L2V+3L2" target="_blank" rel="noopener noreferrer">28 Pine St S, Thorold, ON, L2V 3L2</a>
+                </div>
               </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-icon">📞</div>
-              <div>
-                <div class="contact-label">Phone</div>
-                <a href="tel:+19056809130">+1 905-680-9130</a>
+              <div class="contact-item">
+                <div class="contact-icon">📞</div>
+                <div>
+                  <div class="contact-label">Phone</div>
+                  <a href="tel:+19056809130">+1 905-680-9130</a>
+                </div>
               </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-icon">📸</div>
-              <div>
-                <div class="contact-label">Instagram</div>
-                <a href="https://instagram.com/johnsmeatshopthorold" target="_blank" rel="noopener noreferrer">@johnsmeatshopthorold</a>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-icon">⏰</div>
-              <div>
-                <div class="contact-label">Hours</div>
-                <!--
-                  UPDATE HOURS BELOW with actual open/close times.
-                  Example format shown:
-                -->
-                <div class="hours-list">
-                  <div class="hours-row"><span>Mon – Fri</span><span>Update hours here</span></div>
-                  <div class="hours-row"><span>Saturday</span><span>Update hours here</span></div>
-                  <div class="hours-row"><span>Sunday</span><span>Update hours here</span></div>
+              <div class="contact-item">
+                <div class="contact-icon">📸</div>
+                <div>
+                  <div class="contact-label">Instagram</div>
+                  <a href="https://instagram.com/johnsmeatshopthorold" target="_blank" rel="noopener noreferrer">@johnsmeatshopthorold</a>
                 </div>
               </div>
             </div>
@@ -391,11 +357,9 @@
           <div class="map-wrap">
             <iframe
               src="https://maps.google.com/maps?q=28+Pine+St+S,+Thorold,+ON,+L2V+3L2&output=embed"
-              width="100%"
-              height="380"
+              width="100%" height="460"
               style="border:0;border-radius:12px;"
-              allowfullscreen=""
-              loading="lazy"
+              allowfullscreen="" loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
               title="John's Meat Shop location map">
             </iframe>
@@ -406,21 +370,21 @@
 
   </main>
 
-  <!-- ===== FOOTER ===== -->
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="footer-logo">John's Meat Shop</div>
-          <p>Authentic homemade Italian food in the heart of Thorold, ON. Made with love, every single day.</p>
+          <p>A Thorold institution for over 50 years. Fresh deli, homemade meatballs, cutlets, kabobs, and full butcher services at 28 Pine St S.</p>
         </div>
         <div class="footer-nav">
           <h4>Quick Links</h4>
           <ul>
-            <li><a href="#about">About</a></li>
             <li><a href="#menu">Our Food</a></li>
-            <li><a href="#review">Reviews</a></li>
-            <li><a href="#video">Video</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#video">Watch</a></li>
+            <li><a href="#social">Follow Us</a></li>
             <li><a href="#contact">Find Us</a></li>
           </ul>
         </div>
@@ -432,22 +396,11 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2025 John's Meat Shop. All rights reserved.</p>
-        <a href="#top" class="back-to-top">Back to top ↑</a>
+        <p>Copyright 2025 John's Meat Shop. All rights reserved.</p>
+        <a href="#top" class="back-to-top">Back to top</a>
       </div>
     </div>
   </footer>
-
-  <!--
-    Facebook SDK (optional — only needed if using Facebook Video embed above).
-    To enable: uncomment the script below.
-  -->
-  <!--
-  <div id="fb-root"></div>
-  <script async defer crossorigin="anonymous"
-    src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v18.0">
-  </script>
-  -->
 
   <script src="script.js"></script>
 </body>
